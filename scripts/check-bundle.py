@@ -118,4 +118,5 @@ def main():
     print(f"{count} members, {written} bytes unpacked (limit {limit}), {len(links)} links: the worker's reader takes it")
 
 
-main()
+if __name__ == "__main__":
+    main()
