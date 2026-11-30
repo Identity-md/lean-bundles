@@ -34,3 +34,7 @@ An IMD plane takes these files only when its operator names this repository's re
 each machine checks every file's size and sha256 before it unpacks it.
 
 Lean, Mathlib and pequalnp-proofs are each Apache-2.0; their licence files are inside the archives.
+
+`scripts/check-bundle-test.py` feeds the reader synthetic archives (the archive root, escapes, the worker's
+own records, devices, links that leave or lead nowhere, writing through a link, hard links out of order) and
+asserts each rule. Run it with `python3 -I scripts/check-bundle-test.py`.
